@@ -1,6 +1,6 @@
 # EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+## DATE:18-11-2026
 
 ## AIM: 
 To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
@@ -25,27 +25,45 @@ The inserted elements update with changes to the original design
 Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
 
 ## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+Procedure
+1. Open Autodesk Fusion 360 and create a new design.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Select the XY plane and create a new sketch.
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+3. Draw the base plate using the Line and Circle tools according to the given dimensions.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+4. Draw two circular gear profiles on the base plate and position them properly.
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+5. Use the Circle and Line tools to create the connecting holes and link points.
+
+6. Draw the connecting arms between the gears using the Line and Rectangle tools.
+
+7. Create the two long lever arms on both sides of the mechanism.
+
+8. Apply the required dimensions using the Sketch Dimension tool.
+
+9. Use the Extrude tool to give thickness to the base plate, gears, and connecting links.
+
+10. Create the required holes and circular openings using the Extrude Cut option.
+
+11. Use the Circular Pattern tool to create the gear teeth around the circular profiles.
+
+12. Create separate components for the gears, connecting rods, and lever arms.
+
+13. Use the Joint tool to connect the different components and provide rotational movement.
+
+14. Check the alignment and movement of all connecting parts.
+
+15. Create the final 3D assembly and compare it with the given reference drawing.
+
+16. Save the completed design in Autodesk Fusion 360.
 
 ### Note: 
 If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
 
 ## INPUT: 
+<img width="1217" height="748" alt="WhatsApp Image 2026-12-06 at 9 48 12 PM" src="https://github.com/user-attachments/assets/fe350487-0c38-48ff-8c90-48137a462113" />
+
 
 #### LINKAGE
 ![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
@@ -63,6 +81,7 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+<img width="1493" height="1053" alt="Lakshan ramesh " src="https://github.com/user-attachments/assets/cadef48c-5718-4160-b76e-efd9a3832208" />
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
